@@ -2,7 +2,8 @@
 
 محرر أكواد ومنشئ ملفات ذكي متعدد اللغات، بواجهة عربية RTL، مع **6 ثيمات** وتظليل نحوي.
 
-![preview](screenshots/preview.png)
+![Uploading image.png…]()
+
 
 ## ✨ الميزات
 
